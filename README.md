@@ -2,7 +2,7 @@
 
 Lean 4 companion to *Banach–Mazur distances between spaces C(K) and c* by Agnieszka Gergont and Łukasz Piasecki. Version 0.2.0.
 
-For positive integers $n,k$, the main theorem gives the minimum of $\|T\|\|T^{-1}\|$ over all real continuous linear equivalences from $C([1,\omega^n k])$ onto the space $c$ of convergent sequences with the supremum norm.
+For positive integers $n$ and $k$, the main theorem gives the minimum of $\lVert T\rVert\,\lVert T^{-1}\rVert$ over all isomorphisms $T$ of $C([1,\omega^n k])$ onto $c$.
 
 | Multiplicity | Minimum |
 | --- | --- |
@@ -10,7 +10,7 @@ For positive integers $n,k$, the main theorem gives the minimum of $\|T\|\|T^{-1
 | $k=2$ | $(2n+3+\sqrt{4n^2+4n-7})/2$ |
 | $k\ge 3$ | $n+1+\sqrt{n(n+2)}$ |
 
-Start with [Forest.main](BMCK/Main.lean). Its `IsLeast` conclusion states both the lower bound for every isomorphism and the existence of an isomorphism attaining it. [Audit.three](BMCK/Audit.lean) spells out the case of three convergent sequences. All scalar fields here are real.
+The main result (Theorem 1.1) is formalised in [Forest.main](BMCK/Main.lean). The proof provides both a lower estimate valid for every isomorphism and an explicit isomorphism attaining this bound. The particular case of three convergent sequences is given in [Audit.three](BMCK/Audit.lean). All Banach spaces considered here are real.
 
 ## Build and check
 
@@ -29,7 +29,7 @@ The first run needs access to Lean and the package repositories. The distributio
 * [Lean transcript](docs/lean-check.txt) records the source check and axiom dependencies.
 * [Supplementary calculations](docs/calculations.txt) records the separate exact arithmetic and finite matrix tests.
 
-The reduction of arbitrary compact spaces to ordinal intervals uses classical classification results cited in the paper. The formal theorem starts at the ordinal intervals.
+The reduction to ordinal intervals for compact Hausdorff spaces $K$ such that $C(K)$ is isomorphic to $c$ follows from the classical results of Mazurkiewicz and Sierpiński, and Bessaga and Pełczyński. This reduction is not included in the Lean formalisation.
 
 ## Attribution and citation
 
