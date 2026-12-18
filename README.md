@@ -34,3 +34,7 @@ The reduction to ordinal intervals for compact Hausdorff spaces $K$ such that $C
 ## Attribution and citation
 
 The research, writing and development of this formalisation involved substantial use of OpenAI ChatGPT and Codex. When referring to the software, please cite the version used and the article. The bibliographic information is in [CITATION.cff](CITATION.cff).
+
+## Licence
+
+The [Apache License, Version 2.0](LICENSE) applies only to the Lean formalisation and the accompanying scripts.

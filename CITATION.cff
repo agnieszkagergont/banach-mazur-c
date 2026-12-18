@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 type: software
+license: Apache-2.0
 message: "Please cite this version of the Lean formalisation and the accompanying article by Agnieszka Gergont and Łukasz Piasecki."
 title: "Banach–Mazur distances between spaces C(K) and c (Lean 4 formalisation)"
 authors:
