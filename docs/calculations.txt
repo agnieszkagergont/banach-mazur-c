@@ -1,8 +1,4 @@
 OK: exact scalar identities and comparisons for Section 5.3
-A.4 7/4 19/10 [7/2, 31/10, 31/10, 427/130] 193/190
-A.3 19/10 5/2 [33/10, 7/2, 59/18, 355/102] 1
-A.2 5/2 7/2 [47/15, 29/9, 10/3] 1
-Feasibility checked throughout the three intervals.
 OK: symbolic identities
 OK: n=2, k=1, size=7, product=2 + sqrt(5)
 OK: n=2, k=2, size=14, product=sqrt(17)/2 + 7/2

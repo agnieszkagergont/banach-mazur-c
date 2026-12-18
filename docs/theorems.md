@@ -22,7 +22,6 @@ In [Forest.lean](../BMCK/Forest.lean), `Exact E F t` expresses that `t` is the l
 | §5.1, signs and endpoint values | [BM_Lower](../BMCK/BM_Lower.lean) | `MixedTails.Model.shifted_bound` and `MixedTails.Model.finite_signs`. |
 | §5.2, at least four sequences | [BM_Finite](../BMCK/BM_Finite.lean) | `MixedTails.Model.large_lower`. |
 | §5.3, three sequences | [BM_Lower](../BMCK/BM_Lower.lean), [BM_Exact](../BMCK/BM_Exact.lean) | `MixedTails.Data.step_seven` and `step_eight` are the two branches of Steps 4 and 5 in print. See `MixedTails.ordinal_distortion` and `MixedTails.exact_three`. |
-| Remark 5.4 | [PrintedSystems](../BMCK/PrintedSystems.lean) | `KP.feasible` concerns only the three systems as printed in [arXiv:2511.03435v2](https://arxiv.org/abs/2511.03435v2). This module is independent of the proof of `Forest.main`. |
 
 In several internal statements `n+1` denotes the paper's exponent. Some auxiliary lemmas allow several target limits. The specialisations used by Theorem 1.1 can be followed through `oneColumn` in [Main.lean](../BMCK/Main.lean). The finite coordinates in Lean start at zero. The first output coordinate of the paper is the zeroth coordinate in the code.
 

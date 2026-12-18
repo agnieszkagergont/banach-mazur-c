@@ -22,7 +22,7 @@ lake build BMCK
 lake env python3 scripts/check.py
 ```
 
-The first run needs access to Lean and the package repositories. The distribution includes the toolchain specification and the package lockfile. Leave both unchanged when reproducing this version. The final command rechecks all project modules from source, including the independent arithmetic check of Remark 5.4.
+The first run needs access to Lean and the package repositories. The distribution includes the toolchain specification and the package lockfile. Leave both unchanged when reproducing this version. The final command rechecks all project modules from source.
 
 * [Theorems and conventions](docs/theorems.md) lists the entry points for each section of the paper.
 * [Verification](docs/verification.md) describes the checks performed, scope and limitations.

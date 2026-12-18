@@ -19,7 +19,7 @@ for p in sources:
     graph[p] = [Path(module.replace(".", "/") + ".lean") for module in imports]
     targets.update(re.findall(r"^#print axioms\s+([\w.']+)", text, re.M))
 root_checks = {
-    "KP.feasible", "MixedTails.Model.average_of_tails", "MixedTails.Model.large_lower",
+    "MixedTails.Model.average_of_tails", "MixedTails.Model.large_lower",
     "Forest.main", "Forest.columnFormula", "Forest.manyToOne",
     "Forest.exactTwo", "Audit.both_intervals", "MixedTails.exact_three",
     "MixedTails.Model.averaged_witness", "MixedTails.Model.shifted_bound",

@@ -1,6 +1,4 @@
 Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
-Checking BMCK/PrintedSystems.lean
-'KP.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking BMCK/BM_Lower.lean
 'MixedTails.Model.average_of_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MixedTails.Model.averaged_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -68,4 +66,4 @@ Checking BMCK/Main.lean
 Checking BMCK.lean
 Forest.main {N k : ℕ} (hN : 1 ≤ N) (hk : 1 ≤ k) : IsLeast (Set.range fun T => ‖↑T‖ * ‖↑T.symm‖) (Forest.value N k)
 'Forest.main' depends on axioms: [propext, Classical.choice, Quot.sound]
-OK: 27 project modules and 37 distinct axiom reports.
+OK: 26 project modules and 36 distinct axiom reports.
