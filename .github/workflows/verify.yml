@@ -1,0 +1,30 @@
+name: Check mathematical results
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          auto-config: "false"
+          use-mathlib-cache: "true"
+          use-github-cache: "false"
+          build: "true"
+          test: "false"
+          lint: "false"
+      - name: Recompile project modules and audit axiom reports
+        run: lake env python3 scripts/check.py
+      - name: Check that the lockfile was stable
+        run: git diff --exit-code -- lake-manifest.json lean-toolchain

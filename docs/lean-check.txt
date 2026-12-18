@@ -1,0 +1,71 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking BMCK/PrintedSystems.lean
+'KP.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/BM_Lower.lean
+'MixedTails.Model.average_of_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.Model.averaged_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.Model.shifted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.Model.finite_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.Model.lemma_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.Data.step_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.Data.step_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.ordinal_distortion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/BM_Exact.lean
+'MixedTails.optimum_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.exact_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.exact_three_extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/BM_Finite.lean
+'MixedTails.Model.large_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.finite_distortion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.Interval.decomposeK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.readBlocksK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.ordinal_distortion_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.attained_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.exact_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedTails.exact_finite_extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/Audit.lean
+Audit.three : IsLeast (Set.range fun T => ‖↑T‖ * ‖↑T.symm‖) (2 + √3)
+Audit.finite (k : ℕ) (hk : 3 ≤ k) : IsLeast (Set.range fun T => ‖↑T‖ * ‖↑T.symm‖) (2 + √3)
+Audit.both_intervals (k : ℕ) (hk : 3 ≤ k) : IsLeast (Set.range fun T => ‖↑T‖ * ‖↑T.symm‖) (2 + √3)
+'Audit.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.both_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/Forest.lean
+Checking BMCK/TopUpper.lean
+Checking BMCK/Branch.lean
+Checking BMCK/Glide.lean
+Checking BMCK/TopLower.lean
+Checking BMCK/BlockTheorem.lean
+Checking BMCK/Segments.lean
+'Forest.ordinalExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/Gain.lean
+Checking BMCK/Rows.lean
+'Forest.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/Bounds.lean
+'Forest.lowerMany' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/Splits.lean
+Checking BMCK/Coordinates.lean
+Checking BMCK/Pairs.lean
+'Forest.allUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/TwoLower.lean
+'Forest.lowerOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/Double.lean
+'Forest.exactC2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forest.exactTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/Weight.lean
+'Forest.onCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/ThreeCells.lean
+Checking BMCK/CommonTail.lean
+Checking BMCK/ThreePrice.lean
+'Forest.uPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/ThreeLower.lean
+'Forest.manyToOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK/Main.lean
+'Forest.firstOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forest.oneColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forest.columnFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forest.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BMCK.lean
+Forest.main {N k : ℕ} (hN : 1 ≤ N) (hk : 1 ≤ k) : IsLeast (Set.range fun T => ‖↑T‖ * ‖↑T.symm‖) (Forest.value N k)
+'Forest.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK: 27 project modules and 37 distinct axiom reports.

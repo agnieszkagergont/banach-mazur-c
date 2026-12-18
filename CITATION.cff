@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this version of the Lean formalisation and the accompanying article by Agnieszka Gergont and Łukasz Piasecki."
+title: "Banach–Mazur distances between spaces C(K) and c (Lean 4 formalisation)"
+authors:
+  - family-names: Gergont
+    given-names: Agnieszka
+    affiliation: Lublin University of Technology
+version: "0.2.0"
+abstract: >-
+  Proof of the exact Banach–Mazur distance between the real space of
+  convergent sequences and C([1,ω^n k]) for positive integers n and k,
+  including attainment. OpenAI ChatGPT and Codex were used extensively
+  in the research and in developing the proofs and software.
+keywords:
+  - Banach–Mazur distance
+  - Banach spaces
+  - ordinal intervals
+  - Lean 4
+  - Mathlib
+preferred-citation:
+  type: unpublished
+  title: "Banach–Mazur distances between spaces C(K) and c"
+  authors:
+    - family-names: Gergont
+      given-names: Agnieszka
+      affiliation: Lublin University of Technology
+    - family-names: Piasecki
+      given-names: Łukasz
+      affiliation: Maria Curie-Skłodowska University
