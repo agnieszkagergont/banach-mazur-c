@@ -2,6 +2,13 @@
 
 Lean 4 companion to *Banach–Mazur distances between spaces C(K) and c* by Agnieszka Gergont and Łukasz Piasecki. Version 0.2.0.
 
+## Preprint
+
+Agnieszka Gergont and Łukasz Piasecki,
+*Banach–Mazur distances between spaces C(K) and c*.
+
+[Read the paper (PDF)](Gergont_Piasecki_Banach_Mazur_c.pdf)
+
 Let $c$ denote the space of all convergent real sequences equipped with the supremum norm. For positive integers $n$ and $k$, the main theorem gives the minimum of $\lVert T\rVert\,\lVert T^{-1}\rVert$ over all isomorphisms $T$ of $C([1,\omega^n k])$ onto $c$. 
 
 | Multiplicity | Minimum |
